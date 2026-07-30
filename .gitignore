@@ -1,0 +1,6 @@
+build/
+build-device/
+.omc/
+*.xcodeproj
+.DS_Store
+DerivedData/
